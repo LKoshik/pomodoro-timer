@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.bg{
+    background-image: url("clouds\ background.jpg");
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.current-time{
+    position: absolute;
+    align-self: flex-start;
+    padding-top: 40px;
+    font-size: 25px;
+    color: white;
+}
+
+.creator{
+    position: absolute;
+    align-self: flex-start;
+    color: white;
+    font-size: 35px;
+    left: 0px;
+    padding: 20px 40px;
+}
+.pomodoro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+.pomodoro_container{
+    width: 350px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+.modeDisplay{
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+
+}
+
+.streakControls{
+    display: flex;
+    color: white;
+    font-size: 35px;
+    position: absolute;
+    align-self: flex-start;
+    /* flex-direction: column; */
+    right: 0px;
+    padding: 40px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    margin-right: 30px;
+}
+
+.timer{
+    display: flex;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.clearStreak button{
+    background: none;
+    border: none;
+    position: absolute;
+    top: 46px;
+    right: 5px;
+}
+
+.clearStreak button:hover{
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    transform: translatey(-3px);
+    background-color: #EE4B2B;
+    box-shadow: 0px 0px 10px #EE4B2B;
+    /* -webkit-box-reflect: below 1px linear-gradient(transparent, #0005); */
+}
+
+.mini_bg{
+    width: 350px;
+    height: 300px;
+    border-radius: 8%;
+    background-color: black;
+    opacity: 32%;
+    position: absolute;
+}
+
+.button button {
+    width: 135px;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid white;
+    font-size: 24px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button button:hover{
+    cursor: pointer;
+    background: none;
+    color: white;
+    transition: 0.2s ease-in-out ;
+    transform: translatey(-4px);
+    
+}
+
+@keyframes blink {
+    0% {background-color: #EE4B2B;}
+    50% {background-color: white;}
+    100% {background-color:  #EE4B2B;}
+}
+
+.streakControls button.blink{
+    animation: blink 0.5s ease-in-out 3;
+}

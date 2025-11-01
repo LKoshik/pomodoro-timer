@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg">
+
+        <div class="creator">
+            <h1>By</h1>
+            <h1>koshik</h1>
+        </div>
+
+
+        <div class="current-time" id="current-time">--:-- --</div>
+
+        <div class="streakControls">
+
+            <div class="clearStreak" id="clearStreak">
+                <button id="clearStreakbtn"><img src="delete_bin_img-removebg-preview.png" alt="Clear Streak"
+                        width="30px" height="30px"></button>
+            </div>
+
+            <div class="streakTracker" id="streakTracker">Pomodoro: 0</div>
+
+        </div>
+
+
+        <div class="pomodoro_container">
+            <div class="pomodoro">
+                <div class="modeDisplay" id="modeDisplay">Focus</div>
+                <div class="timer" id="timer">25:00</div>
+                <div class="button">
+                    <button id="start">Start</button>
+                    <button id="pause" style="display: none;">pause</button>
+                    <button id="reset" style="display: none;">reset</button>
+                </div>
+            </div>
+            <div class="shortBreak" style="display: none;">
+                <div class="modeDisplay" id="sBreak">Short Break</div>
+                <div class="timer" id="sTimer">05:00</div>
+            </div>
+
+        </div>
+
+
+        <div class="mini_bg"></div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
